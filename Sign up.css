@@ -1,0 +1,125 @@
+ /* #main{
+    border: 2px solid black;
+    padding: 2%;
+    border-radius: 20px;
+ }
+ .container {
+     margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+  font-size: 25px;
+     
+ }
+ #inputs{
+    line-height: 2px;
+ }
+ #signup{
+padding-left: 50px;
+padding-bottom: 10px;
+ }
+ #button{
+    margin-left: 50px;
+height: 35px;
+width: 250px;
+background-color: rgb(53, 53, 244);
+border-radius: 10px;
+border 0px solid black;
+ } */
+
+
+ 
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Center page */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+/* Main form box */
+#main {
+  background: #fff;
+  padding: 35px 40px;
+  border-radius: 12px;
+  border: 3px solid #2575fc;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  width: 370px;
+  text-align: left;
+}
+
+/* Heading + paragraph */
+#signup {
+  text-align: center;
+  color: #2575fc;
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+p {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Labels + inputs */
+#inputs h4 {
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+#inputs input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 18px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+#inputs input:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 6px rgba(37, 117, 252, 0.4);
+  outline: none;
+}
+
+/* Button styling */
+#button {
+  width: 100%;
+  padding: 12px;
+  background: #2575fc;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#button:hover {
+  background: #1b5edc;
+  transform: translateY(-2px);
+}
+
+/* Small responsiveness */
+@media (max-height: 600px) {
+  .container {
+    align-items: flex-start;
+    padding-top: 30px;
+  }
+}
